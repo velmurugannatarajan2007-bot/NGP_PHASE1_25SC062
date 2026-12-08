@@ -1,4 +1,4 @@
 class Main{
 public static void main(String[]args){
-System.out.println("vel\"murugan\"N");
+System.out.println("NGP\"CS\"batch");
 }}
