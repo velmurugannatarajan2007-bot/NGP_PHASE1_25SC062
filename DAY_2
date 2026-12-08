@@ -1,4 +1,7 @@
-class Main{
+1.BY USING ESCAPE SEQUENCE
+
+
+lass Main{
 public static void main(String[]args){
 System.out.println("NGP\"CS\"batch");
 }}
