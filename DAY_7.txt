@@ -1,0 +1,76 @@
+1.String out put:
+import java.util.*;
+public class Main
+09:50 14-12-2026
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		System.out.print(s);
+	}
+}
+output:
+helo
+helo
+
+next accept only single word.
+strlen()-string length
+strcpy()
+strncpy()
+strncat()
+strnncat()
+strcmp()
+space read and no of words in the given string 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int c=0,w=0;
+		for(char a:s.toCharArray()){
+		    if(a==' ') w++;
+		c++;
+	}
+		System.out.println(" "+c+" "+w+1);}
+}
+no of vowel in  the given String:
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		String v=s.toLowerCase();
+		int c=0,w=0;
+		for(char a:v.toCharArray()){
+		    if(a=='a'||a=='e'||a=='i'||a=='o'||a=='u')
+		    c++;
+	}
+		System.out.println(" "+c+" "+w+1);}
+}
+AEIOUa
+6
+reverse the string:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		
+		String v="";
+		for(char a:s.toCharArray()){
+		    v=a+v;
+		}
+		    System.out.print(v);
+		    
+		
+
+	    
+	    
+	    
+	}}
+vel
+lev
+
