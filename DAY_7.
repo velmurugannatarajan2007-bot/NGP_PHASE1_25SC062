@@ -74,3 +74,200 @@ public class Main
 vel
 lev
 
+
+1.String out put:
+import java.util.*;
+public class Main
+09:50 14-12-2026
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		System.out.print(s);
+	}
+}
+output:
+helo
+helo
+
+next accept only single word.
+strlen()-string length
+strcpy()
+strncpy()
+strncat()
+strnncat()
+strcmp()
+space read and no of words in the given string 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		int c=0,w=0;
+		for(char a:s.toCharArray()){
+		    if(a==' ') w++;
+		c++;
+	}
+		System.out.println(" "+c+" "+w+1);}
+}
+no of vowel in  the given String:
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		String v=s.toLowerCase();
+		int c=0,w=0;
+		for(char a:v.toCharArray()){
+		    if(a=='a'||a=='e'||a=='i'||a=='o'||a=='u')
+		    c++;
+	}
+		System.out.println(" "+c+" "+w+1);}
+}
+AEIOUa
+6
+reverse the string:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		
+		String v="";
+		for(char a:s.toCharArray()){
+		    v=a+v;
+		}
+		    System.out.print(v);
+		    
+		
+
+	    
+	    
+	    
+	}}
+vel
+lev
+
+FINDING UNIQUE VALUE:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		
+		int ar[]=new int[256];
+		
+		for(char a:s.toCharArray()){
+		    ar[a]++;
+		}for(int i=0;i<256;i++){
+		    if(ar[i]==1){
+		        System.out.print((char) (i));
+		    }
+		}
+		    
+	}}
+
+
+OUTPUT:
+BOTTLE
+BELO
+
+count of that letter:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		
+		int ar[]=new int[256];
+		
+		for(char a:s.toCharArray()){
+		    ar[a]++;
+		    
+		}
+		for(int i=0;i<256;i++){
+		    if(ar[i]>0){
+		        System.out.print((char) (i)+""+ar[i]);
+		    }
+		}
+		   }}
+
+output:
+
+AAABBCC
+A 3B 2C 2
+
+
+palindrome:
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine().trim();
+		String b="";
+		int ar[]=new int[256];
+		
+		for(char a:s.toCharArray()){
+		    b=a+b;
+		    
+		}if(b.equals(s)){
+		    System.out.print("palindrome");
+		}else{
+		    System.out.print("not a palindrome")
+		}
+output:
+level
+palindrome
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+	
+		String s1=sc.nextLine();
+		String s2=sc.nextLine();
+		int a=sc.nextInt();
+		int b=sc.nextInt();
+		StringBuilder a1=new StringBuilder(s1);
+		a1.append(s2);
+		System.out.println(a1);
+		a1.delete(a,b);
+		System.out.print(a1);
+		int i=sc.nextInt();
+		a1.deleteCharAt(i);
+		System.out.print(a1);
+	}
+}
+
+
+vel
+murugan
+1
+3
+velmurugan
+vmurugan0
+murugan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
