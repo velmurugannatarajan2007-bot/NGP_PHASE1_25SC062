@@ -1,0 +1,68 @@
+import java.util.*;
+public class Main
+{   static void display(int n){
+    if(n>0){
+        System.out.print(n+" ");
+        display(n-1);
+    }
+}
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+		display(n);
+	}
+}
+output:
+5
+5 4 3 2 1 
+
+fib program:
+import java.util.*;
+public class Main{   
+    static int f(int n){
+      if(n==1||n==0){
+          return n;
+          
+      }else{
+          return f(n-1)+f(n-2);
+      }
+   
+    
+}
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    
+	    int n=sc.nextInt();
+		int v=f(n);
+		System.out.print(v);
+	}
+}
+
+output:
+3
+2
+
+factorial program:
+import java.util.*;
+public class Main{   
+    static int f(int n){
+      if(n==1||n==0){
+          return n;
+          
+      }else{
+          return n*f(n-1);
+      }
+   
+    
+}
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    
+	    int n=sc.nextInt();
+		int v=f(n);
+		System.out.print(v);
+	}
+}
+output:
+5
+120
