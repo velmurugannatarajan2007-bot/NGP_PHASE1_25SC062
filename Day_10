@@ -1,0 +1,202 @@
+import java.util.*;
+class Grand
+{   void gen1(){
+    System.out.print("SILVER");
+    
+}
+}
+class Father extends Grand{
+    void gen2(){
+        Scanner sc=new Scanner(System.in);
+        int v=sc.nextInt();
+        
+        System.out.print("GOLD"+" "+v);
+    }
+}
+class Main{
+  static void main(String[] args) {
+      Father o1=new Father();
+      o1.gen1();
+      o1.gen2();
+		
+	}
+}
+
+
+output:
+
+
+
+
+
+
+import java.util.*;
+class Grand
+{   void gen1(){
+    System.out.print("SILVER");
+    
+}
+}
+class Father extends Grand{
+    void gen2(){
+        Scanner sc=new Scanner(System.in);
+     
+        
+        System.out.print("GOLD"+" ");
+    }
+}
+class son extends Father{
+    void gen3(){
+        Scanner sc=new Scanner(System.in);
+       
+        
+        System.out.print("Diamond"+" ");
+    }
+}    
+class dau extends Father{
+    void gen4(){
+        Scanner sc=new Scanner(System.in);
+      
+        
+        System.out.print("platinum"+" ");
+    }
+}
+class Main{
+  static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("properties of son");
+      son o1=new son();
+      o1.gen2();
+      o1.gen3();
+      Father o2=new Father();
+       System.out.println("properties of Father");
+      o2.gen2();
+      o2.gen2();
+      Grand o3=new Grand();
+       System.out.println("properties of grand");
+      o3.gen1();
+      o3.gen1();
+      dau o4=new dau();
+       System.out.println("properties of dau");
+      o4.gen2();
+      o4.gen1();
+      
+    //   if(n>0){
+    //       Father o2=new Father();
+    //   }
+		
+	}
+}
+
+
+final class:
+import java.util.*;
+final class Grand
+{   void gen1(){
+    System.out.print("SILVER");
+    
+}
+}
+class Father extends Grand{
+    void gen2(){
+        Scanner sc=new Scanner(System.in);
+     
+        
+        System.out.print("GOLD"+" ");
+    }
+}
+
+class Main{
+  static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("properties of son");
+      son o1=new son();
+      o1.gen2();
+      o1.gen3();
+      Father o2=new Father();
+       
+       
+      
+    //   if(n>0){
+    //       Father o2=new Father();
+    //   }
+		
+	}
+}
+out[put:
+Main.java:8: error: cannot inherit from final Grand
+class Father extends Grand{
+                     ^
+Main.java:21: error: cannot find symbol
+      son o1=new son();
+      ^
+  symbol:   class son
+  location: class Main
+Main.java:21: error: cannot find symbol
+      son o1=new son();
+                 ^
+  symbol:   class son
+  location: class Main
+3 errors
+
+
+final in variable:
+import java.util.*;
+class Main{
+  static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      final int a=10;
+      a+=10;
+      System.out.println("properties of son");
+      son o1=new son();
+      o1.gen2();
+      o1.gen3();
+      Father o2=new Father();
+       
+       
+      
+    //   if(n>0){
+    //       Father o2=new Father();
+    //   }
+		
+	}
+}
+Main.java:6: error: cannot assign a value to final variable a
+      a+=10;
+      ^
+
+import java.util.*;
+class Grand
+{   final void gen1(){
+}}
+
+class Father extends Grand{
+    void gen1(){
+        Scanner sc=new Scanner(System.in);
+     
+        
+        System.out.print("GOLD"+" ");
+    }
+}
+
+class Main{
+  static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      System.out.println("properties of son");
+      son o1=new son();
+      o1.gen2();
+      o1.gen3();
+      Father o2=new Father();
+       
+       
+      
+    //   if(n>0){
+    //       Father o2=new Father();
+    //   }
+		
+	}
+}
+
+
+Main.java:7: error: gen1() in Father cannot override gen1() in Grand
+    void gen1(){
