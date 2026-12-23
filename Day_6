@@ -1,0 +1,165 @@
+
+1.FIND THE MISSING NUMBER (LEETCODE -268)
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+
+Scanner sc = new Scanner (System.in);
+int n = sc.nextInt();
+int arr[] = new int [n];
+for (int i =0; i<n-1 ; i++ )
+arr[i]=sc.nextInt();
+int sum=0;
+int m=(n*(n+1)/2);
+for(int i=0; i<n-1; i++)
+sum+=arr[i];
+int tar=m-sum;
+System.out.print(tar);
+}
+}
+
+OUTPUT:
+5
+2 3 4 5
+1
+
+2.SINGLE NUMBER (LEETCODE -136)
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n=nums.length;
+        int sum=0;
+        for(int i=0;i<n;i++)
+        sum=sum^nums[i];
+        return sum;
+    }
+}
+
+3.RUNNING SUM OF 1D ARRAY (LEETCODE -1480)
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int n=nums.length;
+        for(int i=1;i<n;i++)
+        nums[i]=nums[i-1]+nums[i];
+        return nums;
+    }
+}
+
+4.
+class Solution {
+    public int maxProfit(int[] prices) {
+        int n=prices.length;
+        int p=0,mp=0,cp,i;
+        cp=Integer.MAX_VALUE;
+        for(i=0;i<n;i++){
+            if(prices[i]<cp)
+            cp=prices[i];
+            else
+            p=prices[i]-cp;
+            if(p>mp)
+            mp=p;
+        }
+        return mp;
+    }
+}
+
+5.REMOVE DUPLICATE ELEMENT IN SORTED ARRAY(LEETCODE -26)
+class Solution {
+    public int removeDuplicates(int[] nums) {
+        int n=nums.length;
+        int i,j=1;
+        for(i=1;i<n;i++){
+            if(nums[i]>nums[i-1]){
+                nums[j]=nums[i];
+                j++;
+            }
+        }
+        return j;
+    }
+}
+
+6.2D ARRAY
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+
+Scanner sc = new Scanner (System.in);
+int row=sc.nextInt();
+int col=sc.nextInt();
+int arr[][]=new int[row][col];
+for(int i=0; i<row; i++) {
+for(int j=0; j<col; j++) {
+arr[i][j]=sc.nextInt();
+}
+}
+for(int i=0; i<row; i++,System.out.println()) {
+for(int j=0; j<col; j++) {
+System.out.print(arr[i][j]+" ");
+}
+}
+}
+}
+
+OUTPUT:
+2 2
+1 2 3 4
+1 2
+3 4
+
+7.DIAGONAL ELEMENT
+import java.util.*;
+public class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner(System.in);
+
+int n = sc.nextInt();
+
+int arr[][] = new int[n][n];
+int i,j;
+for (i=0; i<n; i++) {
+for (j=0; j<n; j++) arr[i][j] = sc.nextInt();
+}
+for (i=0; i<n; i++) {
+System.out.print(arr[i][i] + " ");
+}
+System.out.println();
+for (i=0; i<n; i++) System.out.print(arr[i][n-i-1] + " ");
+}
+}
+
+OUTPUT:
+3
+1 2 3
+4 5 6
+7 8 9
+1 5 9
+3 5 7
+
+8.INVERSE
+import java.util.*;
+class Main {
+public static void main (String[] args) {
+Scanner sc = new Scanner (System.in);
+int n = sc.nextInt();
+int m = sc.nextInt();
+int arr[][] = new int [n][m];
+for (int i =0; i<n ; i++ ) {
+for(int j=0; j<n; j++) {
+arr[i][j] = sc.nextInt();
+}
+}
+for (int i =0; i<n ; i++,System.out.println()) {
+for(int j=0; j<n; j++) {
+System.out.print(arr[j][i]+" ");
+}
+}
+}
+}
+
+OUTPUT:
+3 3
+1 2 3
+4 5 6
+7 8 9
+1 4 7
+2 5 8
+3 6 9
