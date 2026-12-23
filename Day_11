@@ -1,0 +1,212 @@
+//DIFFERENT NUMBER OF PARAMETERS and typs:
+import java.util.*;
+class Main{   
+    void display(int a,float b){
+        System.out.println(a+b);
+}
+   void display(int a,float b,String c){
+         System.out.println(a+b+" "+c);
+}
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    float b=sc.nextFloat();
+	   // sc.next();
+	    String c=sc.nextLine();
+	    Main o=new Main();
+	    o.display(a,b);
+	    o.display(a,b,c);
+		
+	}
+}
+
+
+
+//DIFFERENT NUMBER OF PARAMETERS:
+import java.util.*;
+class student{
+    student(){
+       
+        
+        
+    }
+    int marks(int a,int b){
+       return(a+b);
+        
+    }
+    int marks(int a,int b,int c){
+        return(a+b+c);
+        
+    }
+    int marks(int a,int b,int c,int d){
+        return(a+b+c+d);
+        
+        
+    }void display(int a,String s){
+        System.out.println("name:"+s);
+        System.out.println("roll number:"+a);
+    }
+    public static void main(String[]args){
+         Scanner sc=new Scanner(System.in);
+         System.out.println("reg of of student:");
+        int n=sc.nextInt();
+         
+        student o=new student();
+        System.out.print("enter student name:");
+        sc.next();
+        String s=sc.nextLine();
+        System.out.println("student marks:");
+        
+        if(n==2){
+            int m1=sc.nextInt();
+            int m2=sc.nextInt();
+            o.marks(m1,m2);
+            o.display(n,s);
+        System.out.print("total Marks:"+ o.marks(m1,m2));
+        }
+        else if(n==2){
+            int m1=sc.nextInt();
+            int m2=sc.nextInt();
+            int m3=sc.nextInt();
+            o.display(n,s);
+        System.out.print("total Marks:"+ o.marks(m1,m2,m3));
+        }
+        else{
+            int m1=sc.nextInt();
+            int m2=sc.nextInt();
+            int m3=sc.nextInt();
+            int m4=sc.nextInt();
+            o.marks(m1,m2,m3,m4);
+            o.display(n,s);
+        System.out.print("total Marks:"+ o.marks(m1,m2,m3,m4));
+        }
+        
+        
+        
+    }
+}
+reg of of student:
+2
+enter student name:VELMURGAN N
+student marks:
+10
+10
+name: N
+roll number:2
+total Marks:20
+
+
+import java.util.*;
+class Payment{
+   void pay(){
+       System.out.println("payment should be bank");
+   } 
+}
+class Gpay extends Payment{
+    void pay(){
+        System.out.println("Pin is required");
+    }
+}
+class Creditcard extends Payment{
+    void pay(){
+        System.out.println("number and expery number");
+    }
+}class Main{
+public static void main(String[]args){
+    Payment g=new Gpay();
+    g.pay();
+    Payment c=new Creditcard();
+    c.pay();
+}}
+
+Pin is required
+number and expery number
+
+
+import java.util.*;
+class shape{
+   int area(){
+      return 1;
+   } 
+}
+class triangle extends shape{
+    int area(int l,int b){
+        return (int)(0.5*l*b);
+    }
+}
+class circle extends shape{
+    double area(int r){
+        return (3.14*r*r);
+    }
+}
+class rectangle extends shape{
+    int area(int l,int b){
+        return l*b;
+    }
+}class Main{
+public static void main(String[]args){
+    Scanner sc=new Scanner(System.in);
+    String s=sc.next();
+    int l=sc.nextInt();
+    int b=sc.nextInt();
+    int r=sc.nextInt();
+   
+    triangle g=new triangle();
+    System.out.println("Area of triangle:"+g.area(l,b));
+    
+    rectangle c=new rectangle();
+    System.out.println("Area of rectangle:"+c.area(l,b));
+ 
+    circle v=new circle();
+    System.out.println("AREA of cricle:"+v.area(r));
+   }
+    
+}
+
+ejeeje
+4  
+4
+4
+Area of triangle:8
+Area of rectangle:16
+AREA of cricle:50.24
+
+
+import java.util.*;
+interface payment{
+     void pay(double amount);
+        
+    
+}
+
+class gpay implements payment{
+    public void pay(double amount){
+        System.out.println("payment using gpay ");
+        System.out.println("Amount paid "+amount);
+        
+    }}
+class credit implements payment{    
+    public void pay(double amount){
+        System.out.print("Payment using creditcard");
+        System.out.print("Payment "+amount);
+    }
+}
+class Main{
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        double m=sc.nextDouble();
+        if(n==1){
+        gpay o=new gpay();
+        o.pay(m);}
+        else{
+            credit d=new credit();
+            d.pay(m);
+        }
+      
+    }
+}
+
+
+
+
