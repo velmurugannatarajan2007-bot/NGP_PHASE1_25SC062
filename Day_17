@@ -1,0 +1,474 @@
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+            head.next=n;
+            head.prev=n;
+        }
+        else{
+            tail.next = n;
+            n.prev=tail;
+            n.next =head;
+            head.prev=n;
+            tail = n;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            do{
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+    }
+
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;
+            
+        }
+        m.display();
+    }
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+1 2 3 4 5 
+
+2.INSERT AT FRONT IN SLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void iap(int j,int k){
+        Node n = new Node(k);
+        if(j==1){
+            n.next=head;
+            head=n;
+            tail=n;
+            return;
+        }
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        int j=sc.nextInt();
+        int k=sc.nextInt();
+        m.iap(j,k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+5
+1 2 3 4 5
+1 6
+6 1 2 3 4 5
+
+3.INSERT AT END IN SLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void iap(int k){
+        Node n = new Node(k);
+        if(tail.next==null){
+            tail.next=n;
+            tail=n;
+            return;
+        }
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        int k=sc.nextInt();
+        m.iap(k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+5
+1 2 3 4 5
+6
+1 2 3 4 5
+
+INSERT AT SPECIFIC POSITION IN SLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void iap(int j,int k){
+        Node n = new Node(k);
+        Node tail=head;
+        for(int i=1;i<j-1;i++){
+            tail.next=n;
+            n.next=tail.next;
+            return;
+        }
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail.next!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        int j=sc.nextInt();
+        int k=sc.nextInt();
+        m.iap(j,k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+5
+1 2 3 4 5
+3 30
+1 2 30 3 4 5
+
+INSERT AT FRONT IN DLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            n.prev=tail;
+            tail = n;
+        }
+    }
+    void iap(int j,int k){
+        Node n = new Node(k);
+        if(j==1){
+            n.next=head;
+            head.prev=n;
+            head=n;
+            tail=n;
+            return;
+        }
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        int j=sc.nextInt();
+        int k=sc.nextInt();
+        m.iap(j,k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+5
+2 3 4 5 6
+1 1
+1 2 3 4 5 6
+
+INSERT AT SPECIFIC POSITION IN DLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            n.prev=tail;
+            tail = n;
+        }
+    }
+    void iap(int j,int k){
+        Node n = new Node(k);
+        //if(j==1){
+          //  n.next=head;
+            //head.prev=n;
+            //head=n;
+            //tail=n;
+            //return;
+        //}
+        Node tail=head;
+        for(int i=1;i<j-1;i++){
+            tail=tail.next;
+        }
+        n.next=tail.next;
+        n.prev=tail;
+        tail.next=n;
+        tail.next.prev=n;
+        if(n.next==null)
+        tail=n;
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        int j=sc.nextInt();
+        int k=sc.nextInt();
+        m.iap(j,k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+5
+1 2 4 5 6
+3 3
+1 2 3 4 5 6
+
+INSERT AT END IN DLL:
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+    Node n= new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next = n;
+            n.prev=tail;
+            tail = n;
+        }
+    }
+    void iap(int k){
+        Node n = new Node(k);
+        if(tail.next==null){
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+        //Node tail=head;
+        //for(int i=1;i<j-1;i++){
+        //    tail=tail.next;
+        //}
+      //  n.next=tail.next;
+        //n.prev=tail;
+       // tail.next=n;
+        //tail.next.prev=n;
+        //if(n.next==null)
+        //tail=n;
+    }
+    void display(){
+        if(head==null){
+           System.out.print("Linkedlist is empty");
+            return;}
+        else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int a=sc.nextInt();
+        Main m = new Main();
+        while(a>0){
+        int d=sc.nextInt();
+        m.insert(d);
+        a--;}
+        //int j=sc.nextInt();
+        int k=sc.nextInt();
+        m.iap(k);
+        m.display();
+    }
+        
+}
+OUTPUT:
+3
+1 2 3 
+4
+1 2 3 4
