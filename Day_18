@@ -1,4 +1,377 @@
-QUEUE :
+STACK:
+
+1.import java.util.*;
+class Stack{
+    int n;
+    int a[];
+    int top;
+    Stack(int size){
+        this.n=size;
+        a= new int[size];
+        this.top=-1;
+    }
+    void push(int d){
+        if(top==n-1){
+            System.out.println("Stack overflow");
+            return;
+        }
+        a[++top]=d;
+        System.out.println(a[top]+" ");
+    }
+    void pop(){
+        if(top==-1){
+            System.out.println("Stack underflow");
+            return;
+        }
+        System.out.println(a[top]+" ");
+        top--;
+    }
+    void peek(){
+        if(top==-1){
+            System.out.println("Stack underflow");
+            return;
+        }
+        System.out.println(a[top]+" ");
+    }
+    void display(){
+        if(top==-1){
+            System.out.println("Stack underflow");
+            return;
+        }
+        for(int i=top;i>=0;i--)
+        System.out.print(a[i]+" ");
+        System.out.println();
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+        Stack s = new Stack(size);
+        while(true){
+            System.out.println("1.push");
+            System.out.println("2.pop");
+            System.out.println("3.peek");
+            System.out.println("4.display");
+            System.out.println("5.Exit");
+            System.out.println("Enter the choice: ");
+            int n=sc.nextInt();
+        switch(n){
+            case 1:
+                System.out.println("Enter the element: ");
+                int d = sc.nextInt();
+                s.push(d);
+                break;
+            case 2:
+                s.pop();
+                break;
+            case 3:
+                s.peek();
+                break;
+            case 4:
+                s.display();
+                break;
+            case 5:
+                System.out.println("Exiting...");
+                return;
+            default:
+                System.out.println("Invalid choice");
+                break;
+            }
+        }
+    }
+}
+
+OUTPUT:
+5
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+10
+10 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+20
+20 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+30
+30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+2
+30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+3
+20 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+4
+20 10 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+5
+Exiting...
+
+STACK WITH LINKEDLIST:
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Stack{
+    private Node top;
+    Stack(){
+        this.top=null;
+    }
+    void push(int d){
+        Node n=new Node(d);
+        n.next=top;
+        top=n;
+        System.out.print(top.data+" ");
+    }
+    void pop(){
+        if(top==null){
+            System.out.println("Stack underflow");
+            return;
+        }
+        System.out.print(top.data+" ");
+        top=top.next;
+    }
+    void peek(){
+        if(top==null){
+            System.out.println("Stack underflow");
+            return;
+        }
+        System.out.print(top.data+" ");
+    }
+    void display(){
+        if(top==null){
+            System.out.println("Stack underflow");
+            return;
+        }
+        Node temp=top;
+        while(temp!=null){
+            System.out.print(temp.data+" ");
+            temp=temp.next;
+        }
+        System.out.println();
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Stack s = new Stack();
+        while(true){
+            System.out.println("1.push");
+            System.out.println("2.pop");
+            System.out.println("3.peek");
+            System.out.println("4.display");
+            System.out.println("5.Exit");
+            System.out.println("Enter the choice: ");
+            int n=sc.nextInt();
+        switch(n){
+            case 1:
+                System.out.println("Enter the element: ");
+                int d = sc.nextInt();
+                s.push(d);
+                break;
+            case 2:
+                s.pop();
+                break;
+            case 3:
+                s.peek();
+                break;
+            case 4:
+                s.display();
+                break;
+            case 5:
+                System.out.println("Exiting...");
+                return;
+            default:
+                System.out.println("Invalid choice");
+                break;
+            }
+        }
+    }
+}
+
+OUTPUT:
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+30
+30 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+20
+20 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+1
+Enter the element: 
+10
+10 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+4
+10 20 30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+2
+10 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+4
+20 30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+3
+20 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+4
+20 30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+3
+20 1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+4
+20 30 
+1.push
+2.pop
+3.peek
+4.display
+5.Exit
+Enter the choice: 
+5
+Exiting...
+
+import java.util.*;
+class Main{
+    static char a[];
+    static int top=-1;
+    static void push(char ch){
+        a[++top]=ch;
+    }
+    static char pop(){
+        return a[top--];
+    }
+    static boolean isEmpty(){
+        return top==-1;
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        a = new char[str.length()];
+        boolean valid = true;
+        for(int i=0;i<str.length();i++){
+            char ch = str.charAt(i);
+            if(ch=='('||ch=='{'||ch=='[')
+            push(ch);
+            else if(ch==')'||ch=='}'||ch==']'){
+                if(isEmpty()){
+                    valid = false;
+                    break;
+                }
+            
+        char t = pop();
+        if((t == '(' && ch != ')')||(t=='[' && ch!=']')||(t=='{' && ch!='}')){
+            valid = false;
+            break;}
+        }
+        }
+    if(!isEmpty()){
+        valid = false;
+    }
+    if(valid)
+    System.out.println("Valid");
+    else
+    System.out.println("Not valid");
+    }
+}
+OUTPUT:
+[{()}]
+Valid
+
+QUEUE:
 import java.util.*;
 class Queue{
     int rear,front;
@@ -69,9 +442,8 @@ public static void main (String[] args) {
     
     }
 }
-
-
-4
+OUTPUT:
+5
 1.Enqueue
 2.Dequeue
 3.Display
@@ -79,15 +451,32 @@ public static void main (String[] args) {
 Enter the choice:
 1
 Enter the element:
-100
-100 1.Enqueue
+10
+10 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+1
+Enter the element:
+20
+20 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+1
+Enter the element:
+30
+30 1.Enqueue
 2.Dequeue
 3.Display
 4.Exit
 Enter the choice:
 3
-100 
-0 
+10 
+20 
+30 
 0 
 0 
 
@@ -96,7 +485,25 @@ Enter the choice:
 3.Display
 4.Exit
 Enter the choice:
+2
+10 1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+3
+10 
+20 
+30 
+0 
+0 
 
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter the choice:
+4
 
 import java.util.*;
 class Node{
@@ -147,7 +554,6 @@ class Queue{
 class Main{
     public static void main (String[] args) {
         Scanner sc = new Scanner(System.in);
-        //int n = sc.nextInt();
         Queue q = new Queue();
         while(true){
             System.out.println("1.ENQUEUE");
@@ -177,3 +583,48 @@ class Main{
         }
     }
 }
+OUTPUT:
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+10
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+20
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+1
+Enter the element to insert:
+30
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+ 2
+10 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+3
+20 30 
+1.ENQUEUE
+2.DEQUEUE
+3.DISPLAY
+4.EXIT
+Enter the choice:
+4
